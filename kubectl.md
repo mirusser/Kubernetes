@@ -106,6 +106,16 @@ kubectl exec my-pod -- printenv
 kubectl exec my-pod -- cat /etc/os-release
 ```
 
+Check files, env vars, networking, and processes
+Common practical uses:
+```bash
+kubectl exec my-pod -- env  
+kubectl exec my-pod -- ps aux  
+kubectl exec my-pod -- netstat -tulpn  
+kubectl exec my-pod -- ls -la /usr/share/nginx/html  
+kubectl exec my-pod -- cat /etc/hosts
+```
+
 ---
 
 Edit `kubectl` default editor:
