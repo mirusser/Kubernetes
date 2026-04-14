@@ -59,3 +59,14 @@ get minikube ip:
 ```bash
 minikube ip
 ```
+
+**addons**
+list all:
+```bash
+minikube addons list
+```
+
+example of enabling:
+```bash
+minikube addons enable metrics-server
+```

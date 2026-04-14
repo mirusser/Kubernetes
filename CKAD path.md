@@ -21,9 +21,10 @@ If completely new to linux start here with free courses:
 ---
 
 Refs:
+
 [kubectl-quick-reference](https://kubernetes.io/docs/reference/kubectl/quick-reference/)
 
-https://github.com/techwithmohamed/CKAD-Certified-Kubernetes-Application-Developer?spm=a2ty_o01.29997172.0.0.737b55fbKkmlrU
+[CKAD-Certified-Kubernetes-Application-Developer](https://github.com/theplatformlab/CKAD-Certified-Kubernetes-Application-Developer)
 
 Videos/yt channels:
 - [Kubernetes YouTube Channel](https://www.youtube.com/@KubernetesCommunity)  Official project updates, KubeCon talks, deep dives|
@@ -47,7 +48,7 @@ Target outcome: your cluster works, and you can create and inspect resources wit
 
 **Day 2 — Kubernetes Basics**
 
-- Work through **Learn Kubernetes Basics** start to finish.
+- Work through [Learn Kubernetes Basics](https://kubernetes.io/docs/tutorials/kubernetes-basics/?spm=a2ty_o01.29997172.0.0.737b55fbKkmlrU)start to finish.
 - Focus on deploy, explore, expose, scale, and update.
 - Repeat the exercises once from memory in your own cluster.
 

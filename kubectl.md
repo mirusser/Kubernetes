@@ -38,6 +38,11 @@ Get information about the service:
 kubectl describe service <service_name>
 ```
 
+get pods with services:
+```bash
+k get pod,svc -n <namespace_name>
+```
+
 ---
 ## Deployments
 get info about deployments
@@ -53,6 +58,39 @@ kubectl create deployment <name> --image=<image> [--dry-run] [options]
 example
 ```bash
 kubectl create deployment nginx-deployment --image=nginx
+```
+
+example with `dry-run`
+```bash
+kubectl create deployment hello-node --image=registry.k8s.io/e2e-test-images/agnhost:2.53 --namespace=test --dry-run=client -o yaml -- /agnhost netexec --http-port=8080
+
+#output:
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  labels:
+    app: hello-node
+  name: hello-node
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: hello-node
+  strategy: {}
+  template:
+    metadata:
+      labels:
+        app: hello-node
+    spec:
+      containers:
+      - command:
+        - /agnhost
+        - netexec
+        - --http-port=8080
+        image: registry.k8s.io/e2e-test-images/agnhost:2.53
+        name: agnhost
+        resources: {}
+status: {}
 ```
 
 Edit deployment:
