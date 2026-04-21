@@ -187,3 +187,6 @@ Spend 10–15 minutes daily on these:
 - solve mixed hands-on tasks under time pressure using the official docs efficiently. Those capabilities line up directly with the current CKAD domain list and exam format.
 
 ---
+
+NOW:
+https://kubernetes.io/docs/tutorials/kubernetes-basics/scale/scale-intro/

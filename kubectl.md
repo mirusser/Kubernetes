@@ -26,6 +26,11 @@ get pods from all namespaces
 kubectl get pods -A
 ```
 
+get pods with label (key=label_name):
+```shell
+kubectl get pods -l <key>=<label_name>
+```
+
 ---
 ## Services
 info about services:
