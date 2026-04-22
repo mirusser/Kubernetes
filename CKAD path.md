@@ -189,4 +189,4 @@ Spend 10–15 minutes daily on these:
 ---
 
 NOW:
-https://kubernetes.io/docs/tutorials/kubernetes-basics/scale/scale-intro/
+https://kubernetes.io/docs/tutorials/configuration/updating-configuration-via-a-configmap/

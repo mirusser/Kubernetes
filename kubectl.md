@@ -124,6 +124,51 @@ kubectl get deployment <service name> -o yaml > <file_name>.yaml
 ```
 
 ---
+## ReplicaSet
+
+list replica sets:
+```bash
+kubectl get rs
+```
+
+manually scale (set the number of replicas):
+```bash
+kubectl scale deployments/kubernetes-bootcamp --replicas=4
+```
+
+---
+## config map
+
+create config map:
+```bash
+kubectl create configmap <configmap_name> --from-literal=<key>=<value>
+```
+
+edit config map:
+```shell
+kubectl edit configmap <name_of_configmap>
+```
+
+
+---
+## rollout
+
+change image (update deployment)
+```bash
+kubectl set image deployments/<deployment_name> <deployment_name>=<new_image_name>
+```
+
+check rollout status:
+```bash
+kubectl rollout status deployment <deployment_name>
+```
+
+undo roll out (roll back):
+```bash
+kubectl rollout undo deployments <deployment_name>
+```
+
+---
 ## exec
 
 Get into the terminal of the pod (open the interactive shell):
